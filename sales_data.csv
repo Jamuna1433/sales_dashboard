@@ -1,0 +1,9 @@
+Date,Product,Region,Quantity,Revenue
+2025-01-01,Laptop,North,2,100000
+2025-01-02,Mobile,South,3,60000
+2025-01-03,Tablet,East,2,60000
+2025-01-04,Laptop,West,1,50000
+2025-01-05,Mobile,North,5,100000
+2025-01-06,Tablet,South,2,60000
+2025-01-07,Laptop,East,3,150000
+2025-01-08,Mobile,West,4,80000
